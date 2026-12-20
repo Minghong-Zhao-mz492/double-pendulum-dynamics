@@ -1,0 +1,2 @@
+# Optional. Only make_figure.py needs this dependency.
+matplotlib>=3.7,<4

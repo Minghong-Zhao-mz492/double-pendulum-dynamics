@@ -1,0 +1,98 @@
+{
+  "small_angle_frequencies": [
+    0.7653668647301795,
+    1.8477590650225735
+  ],
+  "reference_rate": 2560,
+  "comparison": {
+    "initial": [
+      2.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "perturbation": 1e-05,
+    "steps_per_unit": 240,
+    "initial_energy": 3.291991367226145,
+    "max_abs_energy_error": 1.8583875771582825e-08,
+    "observations": [
+      {
+        "time": 0,
+        "offset_distance": 1.0000000000053498e-05,
+        "refinement_distance": 0.0
+      },
+      {
+        "time": 4,
+        "offset_distance": 1.1729058666212688e-05,
+        "refinement_distance": 1.7269855834188056e-10
+      },
+      {
+        "time": 8,
+        "offset_distance": 3.065522456005925e-05,
+        "refinement_distance": 7.687806880431315e-10
+      },
+      {
+        "time": 12,
+        "offset_distance": 6.39678885721023e-05,
+        "refinement_distance": 9.908643088843513e-10
+      },
+      {
+        "time": 16,
+        "offset_distance": 0.001528291625741959,
+        "refinement_distance": 3.585518785725884e-08
+      },
+      {
+        "time": 20,
+        "offset_distance": 0.025136331061921244,
+        "refinement_distance": 5.875538523866856e-07
+      },
+      {
+        "time": 24,
+        "offset_distance": 0.013270706823059284,
+        "refinement_distance": 5.698517816668896e-07
+      },
+      {
+        "time": 28,
+        "offset_distance": 1.0600212325739549,
+        "refinement_distance": 1.728654095338881e-05
+      },
+      {
+        "time": 32,
+        "offset_distance": 1.4475689176241644,
+        "refinement_distance": 3.2553731141180536e-05
+      },
+      {
+        "time": 36,
+        "offset_distance": 0.8418781404357016,
+        "refinement_distance": 0.0003250887200125096
+      }
+    ]
+  },
+  "convergence": [
+    {
+      "rate": 20,
+      "state_error": 7.853914095787376e-06,
+      "max_abs_energy_error": 4.852593040283182e-06
+    },
+    {
+      "rate": 40,
+      "state_error": 5.87802829890993e-07,
+      "max_abs_energy_error": 3.3130179666329695e-07
+    },
+    {
+      "rate": 80,
+      "state_error": 4.048895403801456e-08,
+      "max_abs_energy_error": 2.3233890811269475e-08
+    },
+    {
+      "rate": 160,
+      "state_error": 2.6547066631538823e-09,
+      "max_abs_energy_error": 1.5333823100149857e-09
+    },
+    {
+      "rate": 320,
+      "state_error": 1.6984259136242937e-10,
+      "max_abs_energy_error": 9.845990689427708e-11
+    }
+  ]
+}
