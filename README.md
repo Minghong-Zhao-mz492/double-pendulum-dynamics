@@ -29,10 +29,7 @@ At time 32, the effect of changing the release angle is much larger than the obs
 Let $a,b$ be the absolute rod angles and $u,v$ their angular velocities. Write $c=\cos(a-b)$ and $s=\sin(a-b)$. In dimensionless units the acceleration equations are
 
 $$
-\begin{bmatrix}2 & c \\ c & 1\end{bmatrix}
-\begin{bmatrix}\dot u \\ \dot v\end{bmatrix}
-=
-\begin{bmatrix}-2\sin a - s v^2 \\ -\sin b + s u^2\end{bmatrix}.
+\begin{bmatrix}2 & c \\ c & 1\end{bmatrix} \begin{bmatrix}\dot u \\ \dot v\end{bmatrix} = \begin{bmatrix}-2\sin a - s v^2 \\ -\sin b + s u^2\end{bmatrix}.
 $$
 
 The determinant $2-c^2$ is always at least one. The conserved energy relative to the hanging equilibrium is
